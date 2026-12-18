@@ -64,23 +64,95 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CONUS is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+CONUS provides a comprehensive medical knowledge platform that delivers structured educational content, AI‑assisted research tools, and reliable product information for healthcare professionals, students, and manufacturers. Their services include AI‑driven answer retrieval for doctors, device and standard databases for manufacturers, and licensing solutions for hospitals, all aimed at improving safety and efficiency in medical education and practice.
 
-**Areas:** Company
+**Areas:** Company · Medical · Education · AI · Healthcare
 
 ## CONUS on APIs.io
 
 Everything profiled for CONUS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/conus/](https://apis.io/providers/conus/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [CONUS Domain Security](https://apis.io/security/conus/conus-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [CONUS Plans Pricing](https://apis.io/plans/conus/conus-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.conus-med.com)
+- [Documentation](https://conus-med.com/en/about-us)
+- [Pricing](https://conus-med.com/en/pricing)
+- [Sign up](https://conus-med.com/a/manage/register)
+- [Support](https://conus-med.com/en/support)
+- [Terms of service](https://conus-med.com/en/terms-of-use)
+- [Privacy policy](https://conus-med.com/en/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/conus/](https://apis.io/providers/conus/).
+**Kin Score 19.5** — emerging · rubric 0.42.1 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 14.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 17.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 12.4** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/conus/](https://apis.io/providers/conus/).
 
 ## How this profile is made
 
